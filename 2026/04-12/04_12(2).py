@@ -42,10 +42,7 @@ def opti(barcode):
     return length
 
 def flatten(lis):
-    new = []
-    for l in lis:
-        for c in l:
-            new.append(c)
+    new = [char for bc in lis for char in bc]
     return ''.join(new)
 
 def main() :
